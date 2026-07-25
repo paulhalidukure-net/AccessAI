@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AccessAI | Technology Without Barriers</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#071a2d;
+color:white;
+line-height:1.7;
+}
+
+header{
+padding:25px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+.logo{
+font-size:28px;
+font-weight:700;
+color:#00d4ff;
+}
+
+nav a{
+color:white;
+margin-left:25px;
+text-decoration:none;
+font-weight:500;
+}
+
+.hero{
+
+padding:80px 8%;
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+align-items:center;
+gap:40px;
+
+}
+
+.hero h1{
+font-size:55px;
+margin-bottom:20px;
+}
+
+.hero span{
+color:#00d4ff;
+}
+
+.hero p{
+font-size:18px;
+opacity:.9;
+margin-bottom:30px;
+}
+
+.btn{
+display:inline-block;
+padding:15px 35px;
+background:#00d4ff;
+color:#071a2d;
+text-decoration:none;
+border-radius:40px;
+font-weight:700;
+}
+
+.mockup{
+background:#0d2948;
+padding:35px;
+border-radius:20px;
+box-shadow:0 0 35px rgba(0,212,255,.2);
+}
+
+.mockup h3{
+margin-bottom:20px;
+color:#00d4ff;
+}
+
+.card{
+background:#12375d;
+padding:15px;
+margin:15px 0;
+border-radius:12px;
+}
+
+section{
+padding:70px 8%;
+}
+
+.section-title{
+text-align:center;
+font-size:38px;
+margin-bottom:40px;
+}
+
+.grid{
+
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+
+}
+
+.feature{
+
+background:#0d2948;
+padding:30px;
+border-radius:20px;
+
+}
+
+.feature h3{
+color:#00d4ff;
+margin-bottom:15px;
+}
+
+footer{
+
+background:#031221;
+padding:40px;
+text-align:center;
+
+}
+
+footer a{
+color:#00d4ff;
+text-decoration:none;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">AccessAI</div>
+
+<nav>
+
+<a href="#features">Features</a>
+
+<a href="#impact">Impact</a>
+
+<a href="#about">About</a>
+
+</nav>
+
+</header>
+
+<section class="hero">
+
+<div>
+
+<h1>Technology <span>Without Barriers</span></h1>
+
+<p>
+
+AccessAI is an AI-powered digital health platform designed to eliminate barriers to healthcare through multilingual support, offline access, accessibility tools, and intelligent health guidance.
+
+</p>
+
+<a class="btn" href="#features">Explore Prototype</a>
+
+</div>
+
+<div class="mockup">
+
+<h3>AI Health Assistant</h3>
+
+<div class="card">
+🤖 AI Symptom Checker
+</div>
+
+<div class="card">
+🌍 Local Language Support
+</div>
+
+<div class="card">
+📡 Offline Health Library
+</div>
+
+<div class="card">
+📍 Hospital Locator
+</div>
+
+<div class="card">
+♿ Accessibility Mode
+</div>
+
+<div class="card">
+📞 Emergency Information
+</div>
+
+</div>
+
+</section>
+
+<section id="features">
+
+<h2 class="section-title">Key Features</h2>
+
+<div class="grid">
+
+<div class="feature">
+
+<h3>AI Diagnosis Assistant</h3>
+
+<p>Provides intelligent symptom guidance and health education using AI.</p>
+
+</div>
+
+<div class="feature">
+
+<h3>Offline First</h3>
+
+<p>Essential health information remains available even without internet.</p>
+
+</div>
+
+<div class="feature">
+
+<h3>Inclusive Design</h3>
+
+<p>Voice commands, text-to-speech and disability-friendly interface.</p>
+
+</div>
+
+<div class="feature">
+
+<h3>Healthcare Locator</h3>
+
+<p>Find nearby hospitals and emergency services.</p>
+
+</div>
+
+<div class="feature">
+
+<h3>Multilingual Support</h3>
+
+<p>English, Hausa, Yoruba, Igbo and more Nigerian languages.</p>
+
+</div>
+
+<div class="feature">
+
+<h3>Community Health</h3>
+
+<p>Digital reporting tools supporting community health workers.</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="impact">
+
+<h2 class="section-title">Expected Impact</h2>
+
+<div class="grid">
+
+<div class="feature">
+<h3>Healthcare Access</h3>
+<p>Millions gain trusted health information regardless of location.</p>
+</div>
+
+<div class="feature">
+<h3>Digital Inclusion</h3>
+<p>Supports people with disabilities and low digital literacy.</p>
+</div>
+
+<div class="feature">
+<h3>Health Equity</h3>
+<p>Bridges healthcare gaps across underserved communities.</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="about">
+
+<h2 class="section-title">Project Lead</h2>
+
+<div class="feature">
+
+<h3>Paul Kure Halidu</h3>
+
+<p>
+
+Public Health Science Undergraduate<br>
+
+ICT Professional<br>
+
+AI & Digital Health Innovator<br>
+
+Abdulkadir Kure University, Minna
+
+</p>
+
+<br>
+
+<p>
+
+Building inclusive technology solutions that improve healthcare access for everyone.
+
+</p>
+
+</div>
+
+</section>
+
+<footer>
+
+<h3>AccessAI</h3>
+
+<p>Technology Without Barriers</p>
+
+<br>
+
+<p>
+
+Developed for the NCC Live Hackathon 2026
+
+</p>
+
+<br>
+
+<p>
+
+Email: paulhalidukure@gmail.com
+
+</p>
+
+</footer>
+
+</body>
+
+</html>
